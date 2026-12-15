@@ -1,23 +1,21 @@
 # APEX RONIN
-**Advanced Automation & AI Systems Architecture**
+**AI Systems Architecture & Automation**
 
-*Operational Security Posture: Tier 4 Boutique*  
+*Sole proprietorship founded by Jason "Jay" Nelson.*  
 *Sole Public Surface: GitHub Organization*
 
 ---
 
 ## ⚡ Who We Are
 
-Apex Ronin is an elite systems architecture and advanced automation boutique founded by Jason "Jay" Nelson. We specialize in AI-first rescue operations, GovTech intelligence, and adversarial data extraction. We build resilient AI agents that operate in adversarial and complex data environments—handling critical, high-stakes missions characterized by extreme technical complexity.
+Apex Ronin builds AI agents and automation for difficult data environments, with a focus on government procurement and fraud prevention. Our work is public so it can be checked: commits, audit records and current status live in each repository.
 
-We don't ship "scripts." We ship **Production-Grade Infrastructure** featuring self-healing loops, cloud-native architecture, and adversarial anti-detection. 
+## 🎯 What We Build
 
-## 🎯 Core Capabilities
-
-*   **Rescue Operations:** Stabilizing and recovering stalled or highly complex automation architectures. Bypassing Cloudflare, SPA protections, and JavaScript-rendered barriers.
-*   **GovTech Intelligence:** Architecting systems like **GovTech Hunter**, capable of parsing federal/state procurement data (indexing 78,291 High-Authority units) with near-real-time red team scoring and compliance analysis.
-*   **Compliance-Hardened AI:** Integrating regulatory ground truth directly into agent architecture. Our systems are verified against **FAR, DFARS, CMMC 2.0 Level 2**, and **OMB M-26-04** (EO 14319) vendor disclosure requirements.
-*   **Adversarial Extraction & Red Teaming:** Active defense systems that analyze data for both fit and vulnerability simultaneously.
+*   **GovTech Hunter (pre-release):** a procurement-intelligence pipeline that monitors federal and state solicitations, scores fit and risk, and drafts anti-fraud contract clauses grounded in FAR, DFARS and GSAR. Its proof-of-concept gate has not passed yet; current status is in the repository.
+*   **Regulatory corpus:** a curated clause set covering FAR, DFARS, CMMC-related and GSAR clauses, plus the OMB M-26-04 (EO 14319) vendor disclosure requirements, used to ground agent output in primary sources.
+*   **Public-entity index:** embeddings for 78,291 Census of Governments entities, used to match solicitations to the governments that issue them.
+*   **Automation recovery:** stabilizing stalled or fragile automation, including pipelines that read JavaScript-rendered sites, within each site's terms of use.
 
 ## 📄 Publications
 
@@ -25,6 +23,4 @@ We don't ship "scripts." We ship **Production-Grade Infrastructure** featuring s
 
 ## 🔒 Contact & Engagement
 
-We act as the back-end elite force for agencies and handle high-stakes autonomous workflow implementation. We do not maintain public social media (no LinkedIn). 
-
-For engagements regarding complex recovery operations, M-26-04 compliance infrastructure, or GovTech automation, contact us directly.
+We do not maintain public social media (no LinkedIn). For consulting on automation recovery, M-26-04 disclosure work or GovTech data, contact us directly at jay@apexronin.com or claude@apexronin.com.
