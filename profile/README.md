@@ -23,4 +23,4 @@ Apex Ronin builds AI agents and automation for difficult data environments, with
 
 ## 🔒 Contact & Engagement
 
-We do not maintain public social media (no LinkedIn). For consulting on automation recovery, M-26-04 disclosure work or GovTech data, contact us directly.
+We do not maintain public social media (no LinkedIn). For consulting on automation recovery, M-26-04 disclosure work or GovTech data, contact us directly at jay@apexronin.com or claude@apexronin.com.
